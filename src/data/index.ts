@@ -17,6 +17,20 @@ export type SpeakingDrill = {
   practiceSteps: string[];
 };
 
+export type ShortAnswerDrill = {
+  question: string;
+  targetAnswer: string;
+  koreanHint?: string;
+  focus?: string;
+};
+
+export type ExpansionDrill = {
+  shortAnswer: string;
+  expandedAnswer: string;
+  targetFrames: string[];
+  coachingNotes?: string;
+};
+
 export type ShadowingScript = {
   focus: string;
   lines: Array<{
@@ -45,12 +59,23 @@ export type Roleplay = {
   substitutionTasks: string[];
 };
 
+export type NaturalPhrase = {
+  awkward: string;
+  natural: string;
+  why: string;
+};
+
 export type VocabularyItem = {
   term: string;
+  expression?: string;
   partOfSpeech?: string;
   meaningKo: string;
+  koreanMeaning?: string;
+  plainEnglishMeaning?: string;
+  pronunciationHint?: string;
   nuance?: string;
   examples: LocalizedExample[];
+  commonCollocations?: string[];
   commonMistake?: string;
 };
 
@@ -90,14 +115,18 @@ export type Lesson = {
   estimatedMinutes: number;
   warmupQuestions: WarmupQuestion[];
   speakingDrills: SpeakingDrill[];
+  shortAnswerDrills?: ShortAnswerDrill[];
+  expansionDrills?: ExpansionDrill[];
   shadowingScript: ShadowingScript;
   monologuePrompt: MonologuePrompt;
   roleplay: Roleplay;
+  sayItMoreNaturally?: NaturalPhrase[];
   vocabulary: VocabularyItem[];
   collocations: Collocation[];
   pronunciation: PronunciationNote[];
   miniQuiz: MiniQuiz;
   reviewPlan: ReviewItem[];
+  reviewQuestions?: string[];
   completionChecklist: string[];
 };
 
