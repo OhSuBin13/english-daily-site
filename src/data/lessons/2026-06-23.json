@@ -1,0 +1,358 @@
+{
+  "date": "2026-06-23",
+  "title": "Speaking Up in a Work Discussion",
+  "level": "Intermediate",
+  "topic": "Work conversations",
+  "estimatedMinutes": 25,
+  "warmupQuestions": [
+    {
+      "question": "When was the last time you wanted to disagree politely in a meeting?",
+      "koreanHint": "회의에서 정중하게 반대하고 싶었던 상황을 떠올려 보세요.",
+      "sampleAnswer": "Last week, I wanted to push back on a deadline because the scope was not clear yet.",
+      "commonMistake": "Korean speakers often say, \"I oppose it\". In daily work English, \"I'd push back on that\" sounds more natural and less aggressive."
+    },
+    {
+      "question": "What makes it hard for you to speak up in English?",
+      "koreanHint": "영어로 의견을 내기 어려운 이유를 구체적으로 말해 보세요.",
+      "sampleAnswer": "I usually understand the topic, but I need a few extra seconds to organize my point."
+    }
+  ],
+  "speakingDrills": [
+    {
+      "pattern": "I'd push back on that a little.",
+      "koreanMeaning": "그 부분은 조금 이견을 내고 싶습니다.",
+      "examples": [
+        {
+          "english": "I'd push back on that a little because the timeline assumes everything goes perfectly.",
+          "korean": "일정이 모든 일이 완벽하게 진행된다는 가정에 기반해서, 그 부분은 조금 이견을 내고 싶습니다."
+        },
+        {
+          "english": "I'd push back on the idea that we can finish this without another review.",
+          "korean": "추가 검토 없이 끝낼 수 있다는 생각에는 이견을 내고 싶습니다."
+        }
+      ],
+      "practiceSteps": [
+        "Say the pattern slowly three times.",
+        "Replace \"that\" with \"the deadline\", \"the estimate\", and \"the wording\".",
+        "Add one clear reason after \"because\"."
+      ]
+    },
+    {
+      "pattern": "Can we take a step back and look at the goal?",
+      "koreanMeaning": "잠시 한 발 물러서서 목표를 다시 볼 수 있을까요?",
+      "examples": [
+        {
+          "english": "Can we take a step back and look at the goal before we decide on the tool?",
+          "korean": "도구를 결정하기 전에 잠시 한 발 물러서서 목표를 다시 볼 수 있을까요?"
+        },
+        {
+          "english": "Can we take a step back? I think we're solving two different problems.",
+          "korean": "잠시 되짚어 볼 수 있을까요? 지금 서로 다른 두 문제를 해결하려는 것 같습니다."
+        }
+      ],
+      "practiceSteps": [
+        "Use a calm, downward intonation at the end.",
+        "Pause after \"step back\".",
+        "Follow with one sentence that explains why you want to reset the discussion."
+      ]
+    },
+    {
+      "pattern": "My concern is that...",
+      "koreanMeaning": "제가 우려하는 점은 ...입니다.",
+      "examples": [
+        {
+          "english": "My concern is that the customer will read this as a promise, not an estimate.",
+          "korean": "제가 우려하는 점은 고객이 이것을 추정이 아니라 약속으로 받아들일 수 있다는 것입니다."
+        },
+        {
+          "english": "My concern is that we don't have enough context to make that call today.",
+          "korean": "제가 우려하는 점은 오늘 그 결정을 내릴 만큼 충분한 맥락이 없다는 것입니다."
+        }
+      ],
+      "practiceSteps": [
+        "Start with \"My concern is that\".",
+        "Add a specific risk.",
+        "End with a practical next step."
+      ]
+    }
+  ],
+  "shadowingScript": {
+    "focus": "Polite disagreement with clear reasoning",
+    "lines": [
+      {
+        "speaker": "A",
+        "text": "I think we can launch this by Friday if we keep the scope as it is.",
+        "korean": "범위를 그대로 유지하면 금요일까지 출시할 수 있을 것 같습니다."
+      },
+      {
+        "speaker": "B",
+        "text": "I'd push back on that a little. The plan still depends on a review we haven't scheduled yet.",
+        "korean": "그 부분은 조금 이견이 있습니다. 아직 일정이 잡히지 않은 검토에 계획이 의존하고 있어요.",
+        "note": "Say \"push back on that\" as one smooth chunk."
+      },
+      {
+        "speaker": "A",
+        "text": "So you think Friday is unrealistic?",
+        "korean": "그러면 금요일은 현실적이지 않다고 보시나요?"
+      },
+      {
+        "speaker": "B",
+        "text": "Not impossible, but risky. Can we take a step back and look at the goal?",
+        "korean": "불가능하다는 뜻은 아니지만 위험합니다. 잠시 한 발 물러서서 목표를 다시 볼 수 있을까요?"
+      },
+      {
+        "speaker": "B",
+        "text": "If the goal is a stable release, I'd rather cut one feature than skip the review.",
+        "korean": "목표가 안정적인 출시라면, 검토를 건너뛰기보다 기능 하나를 줄이는 편이 낫겠습니다."
+      }
+    ]
+  },
+  "monologuePrompt": {
+    "prompt": "Speak for one minute about a work plan you think is too optimistic.",
+    "structure": [
+      "Name the plan in one sentence.",
+      "Use \"My concern is that...\" to explain the risk.",
+      "Use \"I'd rather... than...\" to suggest a better trade-off.",
+      "Close with one practical next step."
+    ],
+    "usefulFrames": [
+      "My concern is that...",
+      "I'd push back on the timeline because...",
+      "I'd rather reduce the scope than rush the review.",
+      "The next step I would suggest is..."
+    ],
+    "successCriteria": [
+      "Speak for at least 50 seconds.",
+      "Use two target chunks naturally.",
+      "Give one specific reason, not a vague feeling."
+    ]
+  },
+  "roleplay": {
+    "situation": "A teammate wants to move quickly, but you think the team needs one more review.",
+    "roles": ["You: cautious but practical teammate", "Partner: teammate pushing for speed"],
+    "dialogue": [
+      {
+        "speaker": "Partner",
+        "line": "I think we should send it today. We can fix small issues later.",
+        "korean": "오늘 보내야 한다고 생각해요. 작은 문제는 나중에 고치면 됩니다."
+      },
+      {
+        "speaker": "You",
+        "line": "I get the urgency, but I'd push back on sending it without one final review.",
+        "korean": "급한 건 이해하지만, 마지막 검토 없이 보내는 것에는 이견이 있습니다."
+      },
+      {
+        "speaker": "Partner",
+        "line": "What are you worried about?",
+        "korean": "어떤 점이 걱정되나요?"
+      },
+      {
+        "speaker": "You",
+        "line": "My concern is that the client may treat the numbers as final.",
+        "korean": "제가 우려하는 점은 고객이 그 숫자들을 최종 확정으로 받아들일 수 있다는 것입니다."
+      },
+      {
+        "speaker": "Partner",
+        "line": "Fair point. What do you suggest?",
+        "korean": "일리 있네요. 어떻게 하면 좋겠어요?"
+      },
+      {
+        "speaker": "You",
+        "line": "Can we take a step back and confirm what has to go out today? I'd rather send a shorter update than send an unclear one.",
+        "korean": "잠시 한 발 물러서서 오늘 꼭 나가야 하는 내용을 확인할 수 있을까요? 불명확한 내용을 보내기보다 더 짧은 업데이트를 보내는 편이 낫겠습니다."
+      }
+    ],
+    "substitutionTasks": [
+      "Replace \"client\" with \"manager\", \"customer\", and \"finance team\".",
+      "Replace \"numbers\" with \"timeline\", \"scope\", and \"wording\".",
+      "Make the final suggestion softer by adding \"maybe\" or \"it might be better to\"."
+    ]
+  },
+  "vocabulary": [
+    {
+      "term": "push back on",
+      "partOfSpeech": "phrasal verb",
+      "meaningKo": "정중하게 반대하다, 이의를 제기하다",
+      "nuance": "Direct enough for work, but softer than \"disagree strongly\".",
+      "examples": [
+        {
+          "english": "I want to push back on the assumption that this will only take one day.",
+          "korean": "이 일이 하루밖에 걸리지 않을 것이라는 가정에는 이의를 제기하고 싶습니다."
+        },
+        {
+          "english": "She pushed back on the wording because it sounded too final.",
+          "korean": "그녀는 문구가 너무 확정적으로 들려서 이의를 제기했습니다."
+        }
+      ],
+      "commonMistake": "Do not say \"push back to the opinion\". Say \"push back on the opinion\"."
+    },
+    {
+      "term": "concern",
+      "partOfSpeech": "noun",
+      "meaningKo": "우려, 걱정되는 점",
+      "nuance": "In business English, \"concern\" often means a specific risk, not just emotion.",
+      "examples": [
+        {
+          "english": "My main concern is that the data is two weeks old.",
+          "korean": "제가 가장 우려하는 점은 데이터가 2주 전 것이라는 점입니다."
+        },
+        {
+          "english": "Do you have any concerns about the proposal?",
+          "korean": "그 제안에 대해 우려되는 점이 있나요?"
+        }
+      ],
+      "commonMistake": "Korean speakers often overuse \"worry\". In meetings, \"concern\" sounds more precise."
+    },
+    {
+      "term": "assumption",
+      "partOfSpeech": "noun",
+      "meaningKo": "가정, 전제",
+      "examples": [
+        {
+          "english": "That estimate is based on the assumption that design is already finished.",
+          "korean": "그 견적은 디자인이 이미 끝났다는 가정에 기반합니다."
+        },
+        {
+          "english": "Let's make the assumptions explicit before we commit to the date.",
+          "korean": "날짜를 확정하기 전에 가정을 명확히 합시다."
+        }
+      ],
+      "commonMistake": "Do not pronounce it like \"a-SOOM-tion\". The middle sounds like \"sump\"."
+    },
+    {
+      "term": "trade-off",
+      "partOfSpeech": "noun",
+      "meaningKo": "상충 관계, 하나를 얻기 위해 다른 것을 포기하는 선택",
+      "examples": [
+        {
+          "english": "The trade-off is speed versus accuracy.",
+          "korean": "상충 관계는 속도와 정확성입니다."
+        },
+        {
+          "english": "If we want a faster launch, the trade-off is fewer features.",
+          "korean": "더 빠른 출시를 원한다면, 그 대신 기능을 줄여야 합니다."
+        }
+      ],
+      "commonMistake": "Use \"a trade-off\" as a noun. Do not say \"we need to trade-off it\"."
+    },
+    {
+      "term": "scope",
+      "partOfSpeech": "noun",
+      "meaningKo": "범위",
+      "examples": [
+        {
+          "english": "The scope is too broad for a one-week project.",
+          "korean": "그 범위는 1주짜리 프로젝트치고 너무 넓습니다."
+        },
+        {
+          "english": "We can keep the deadline if we reduce the scope.",
+          "korean": "범위를 줄이면 마감일을 지킬 수 있습니다."
+        }
+      ],
+      "commonMistake": "\"Scope\" is not the same as \"scale\". Scope means what is included; scale means size or volume."
+    }
+  ],
+  "collocations": [
+    {
+      "chunk": "make the assumptions explicit",
+      "meaningKo": "가정을 명확히 하다",
+      "examples": [
+        {
+          "english": "Before we agree on the deadline, let's make the assumptions explicit.",
+          "korean": "마감일에 동의하기 전에 가정을 명확히 합시다."
+        },
+        {
+          "english": "The document should make the assumptions explicit.",
+          "korean": "그 문서는 가정을 명확히 드러내야 합니다."
+        }
+      ],
+      "speakingPrompt": "Say one assumption behind your current plan."
+    },
+    {
+      "chunk": "cut the scope",
+      "meaningKo": "범위를 줄이다",
+      "examples": [
+        {
+          "english": "If the date cannot move, we need to cut the scope.",
+          "korean": "날짜를 움직일 수 없다면 범위를 줄여야 합니다."
+        },
+        {
+          "english": "I'd rather cut the scope than lower the quality.",
+          "korean": "품질을 낮추기보다 범위를 줄이는 편이 낫겠습니다."
+        }
+      ],
+      "speakingPrompt": "Name one feature you would cut from an unrealistic plan."
+    },
+    {
+      "chunk": "treat something as final",
+      "meaningKo": "무언가를 최종 확정으로 받아들이다",
+      "examples": [
+        {
+          "english": "Please don't treat these numbers as final yet.",
+          "korean": "이 숫자들을 아직 최종 확정으로 받아들이지 말아 주세요."
+        },
+        {
+          "english": "The client treated the draft as final, which created confusion.",
+          "korean": "고객이 초안을 최종본으로 받아들여 혼란이 생겼습니다."
+        }
+      ],
+      "speakingPrompt": "Explain one thing that should not be treated as final yet."
+    }
+  ],
+  "pronunciation": [
+    {
+      "target": "push back on that",
+      "note": "Link the words: push-back-on-that. Do not pause after each word.",
+      "practice": ["push back", "push back on", "push back on that"]
+    },
+    {
+      "target": "concern is that",
+      "note": "The rhythm is con-CERN-is-that. Keep \"is that\" light and quick.",
+      "practice": ["My concern is that...", "My main concern is that the timing is risky."]
+    },
+    {
+      "target": "I'd rather cut the scope than skip the review",
+      "note": "Stress the contrast: CUT the scope / SKIP the review.",
+      "practice": [
+        "I'd rather cut the scope.",
+        "I'd rather cut the scope than skip the review."
+      ]
+    }
+  ],
+  "miniQuiz": {
+    "questions": [
+      {
+        "type": "fill-in",
+        "question": "I'd like to push ___ on the timeline a little.",
+        "answer": "back",
+        "explanationKo": "\"push back on\"은 의견이나 계획에 정중히 이견을 낼 때 쓰는 덩어리 표현입니다."
+      },
+      {
+        "type": "rewrite",
+        "question": "Rewrite naturally: \"I worry that the client will think this is final.\"",
+        "answer": "My concern is that the client will treat this as final.",
+        "explanationKo": "회의에서는 \"I worry\"보다 \"My concern is that\"이 더 구체적이고 전문적으로 들립니다."
+      },
+      {
+        "type": "speaking",
+        "question": "Say one sentence with \"I'd rather... than...\" about quality and speed.",
+        "answer": "I'd rather move the date than skip the quality check.",
+        "explanationKo": "정답 문장은 다양합니다. 핵심은 두 선택지를 비교해서 말하는 것입니다."
+      }
+    ]
+  },
+  "reviewPlan": [
+    {
+      "sourceDate": "2026-06-23",
+      "items": ["I'd push back on that a little.", "My concern is that...", "cut the scope"],
+      "task": "This is the first stored lesson. Review these three chunks tomorrow before starting the next lesson."
+    }
+  ],
+  "completionChecklist": [
+    "Answer both warm-up questions out loud.",
+    "Repeat each speaking drill with one original reason.",
+    "Shadow the full script twice.",
+    "Record or speak the 1-minute monologue.",
+    "Complete the mini quiz without looking at the answers first."
+  ]
+}
